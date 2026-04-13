@@ -1,0 +1,5 @@
+{
+  "name": "AI Virtual Try-On",
+  "description": "A professional virtual try-on application powered by Gemini Nano Banana Pro for seamless clothing synthesis.",
+  "requestFramePermissions": []
+}
